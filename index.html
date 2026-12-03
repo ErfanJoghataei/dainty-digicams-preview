@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An unofficial storefront concept for Dainty Digicams, a vintage compact camera seller in Winnipeg.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#a92432">
+  <title>Dainty Digicams — Vintage digital cameras</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23a92432'/%3E%3Cpath fill='%23fff7ed' d='M32 7 37 26 57 32 37 37 32 57 26 37 7 32 26 26Z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./store.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#catalog">Skip to cameras</a>
+  <header class="site-header">
+    <div class="notice">Unofficial storefront preview <span aria-hidden="true">✦</span> Winnipeg, MB</div>
+    <div class="nav wrap">
+      <a class="wordmark" href="#top" aria-label="Dainty Digicams home">dainty<span>.</span><small>DIGICAMS</small></a>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="#catalog">The cameras</a><a href="#pickup">Pickup &amp; shipping</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <button class="bag" id="open-bag" type="button" aria-haspopup="dialog">Bag <span id="bag-count">0</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> Vintage digital cameras</p>
+        <h1 id="hero-title">Small cameras.<br><em>Big memories.</em></h1>
+        <p class="intro">Pocket-sized digicams for nights out, road trips, and all the good stuff in between.</p>
+        <a href="#catalog" class="button primary">Browse the cameras <span aria-hidden="true">↘</span></a>
+      </div>
+      <figure class="hero-art">
+        <div class="frame" aria-hidden="true"></div>
+        <img src="./assets/a1000.webp" width="1000" height="650" alt="Reference photo of a Canon PowerShot A1000 IS">
+        <figcaption class="hero-meta"><span>Canon PowerShot A1000 IS</span><span>Reference photo</span></figcaption>
+      </figure>
+    </section>
+    <div class="strip">
+      <span>Tested &amp; cleaned</span><i aria-hidden="true">✦</i><span>Winnipeg pickup</span><i aria-hidden="true">✦</i><span>Canada-wide shipping</span>
+    </div>
+    <section class="catalog wrap" id="catalog" aria-labelledby="catalog-title">
+      <div class="catalog-heading">
+        <div><p class="eyebrow eyebrow-dark">The camera shelf</p><h2 id="catalog-title">Find your digicam.</h2></div>
+        <p>Browse recent listings. Check the original post for the latest availability.</p>
+      </div>
+      <div class="tools">
+        <div class="filters" aria-label="Filter cameras">
+          <button type="button" data-filter="all" aria-pressed="true">All cameras</button>
+          <button type="button" data-filter="ccd" aria-pressed="false">CCD compacts</button>
+          <button type="button" data-filter="outdoor" aria-pressed="false">Waterproof</button>
+          <button type="button" data-filter="sold" aria-pressed="false">Sold archive</button>
+        </div>
+        <label class="search"><span class="sr-only">Search cameras</span><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search cameras"></label>
+      </div>
+      <p id="results" class="sr-only" aria-live="polite"></p>
+      <div class="products" id="products"></div>
+      <noscript>Enable JavaScript to browse the catalogue and try the demo bag.</noscript>
+    </section>
+    <section id="pickup" class="pickup wrap">
+      <div class="pickup-title"><p class="eyebrow">From Winnipeg, MB</p><h2>Pickup &amp;<br><em>shipping.</em></h2></div>
+      <div class="pickup-info">
+        <h3>Try it at pickup</h3><p>Dainty invites buyers to test cameras before completing a local purchase near KP Mall or the Exchange District. The shop lists all sales as final.</p>
+        <h3>Shipping across Canada</h3><p>Confirm availability, the pickup location, or shipping details directly with Dainty.</p>
+        <a class="button outline" href="https://www.instagram.com/dainty.digicams/" target="_blank" rel="noopener">Dainty on Instagram <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <a class="wordmark" href="#top">dainty<span>.</span><small>DIGICAMS</small></a>
+    <p>Independent design concept · no orders or payments</p>
+    <a href="./credits.html">Image credits</a>
+  </footer>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <form method="dialog" class="dialog-close"><button type="submit" aria-label="Close camera details">×</button></form>
+    <div id="detail-content"></div>
+  </dialog>
+  <dialog id="bag-dialog" class="drawer" aria-labelledby="bag-title">
+    <form method="dialog" class="dialog-close"><button type="submit" aria-label="Close bag">×</button></form>
+    <div class="drawer-body">
+      <h2 id="bag-title">Your bag.</h2>
+      <p class="muted">Demo only. Saving a camera here places no order and reserves no stock.</p>
+      <div id="bag-items"></div>
+      <div class="subtotal" id="subtotal"></div>
+      <form method="dialog"><button class="button primary" type="submit">Keep browsing</button></form>
+    </div>
+  </dialog>
+  <p class="toast" id="toast" role="status" hidden></p>
+</body>
+</html>
