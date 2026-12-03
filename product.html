@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#a92432">
+  <title>Camera details — Dainty Digicams</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23a92432'/%3E%3Cpath fill='%23fff7ed' d='M32 7 37 26 57 32 37 37 32 57 26 37 7 32 26 26Z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./store.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#camera-page">Skip to camera details</a>
+  <header class="site-header">
+    <div class="notice">Vintage digicams <span aria-hidden="true">✦</span> Winnipeg, MB</div>
+    <div class="nav wrap">
+      <a class="wordmark" href="./" aria-label="Dainty Digicams home">dainty<span>.</span><small>DIGICAMS</small></a>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="./#catalog">The cameras</a><a href="./#pickup">Pickup &amp; shipping</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <button class="bag" id="open-bag" type="button" aria-haspopup="dialog" aria-label="Shopping cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h3l2.4 11h11.4l2.2-8H6"/><circle cx="9" cy="19.5" r="1.2"/><circle cx="18" cy="19.5" r="1.2"/></svg><span id="bag-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap camera-page" id="camera-page">
+    <noscript>Enable JavaScript to view camera details.</noscript>
+  </main>
+  <footer class="site-footer"></footer>
+  <div id="cart-ui"></div>
+</body>
+</html>

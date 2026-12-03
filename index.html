@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="An unofficial storefront concept for Dainty Digicams, a vintage compact camera seller in Winnipeg.">
+  <meta name="description" content="Browse vintage compact cameras at Dainty Digicams in Winnipeg.">
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#a92432">
   <title>Dainty Digicams — Vintage digital cameras</title>
@@ -14,7 +14,7 @@
 <body>
   <a class="skip" href="#catalog">Skip to cameras</a>
   <header class="site-header">
-    <div class="notice">Unofficial storefront preview <span aria-hidden="true">✦</span> Winnipeg, MB</div>
+    <div class="notice">Vintage digicams <span aria-hidden="true">✦</span> Winnipeg, MB</div>
     <div class="nav wrap">
       <a class="wordmark" href="#top" aria-label="Dainty Digicams home">dainty<span>.</span><small>DIGICAMS</small></a>
       <nav id="site-nav" aria-label="Main navigation">
@@ -22,7 +22,9 @@
       </nav>
       <div class="nav-actions">
         <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-        <button class="bag" id="open-bag" type="button" aria-haspopup="dialog">Bag <span id="bag-count">0</span></button>
+        <button class="bag" id="open-bag" type="button" aria-haspopup="dialog" aria-label="Shopping cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h3l2.4 11h11.4l2.2-8H6"/><circle cx="9" cy="19.5" r="1.2"/><circle cx="18" cy="19.5" r="1.2"/></svg><span id="bag-count">0</span>
+        </button>
       </div>
     </div>
   </header>
@@ -37,7 +39,7 @@
       <figure class="hero-art">
         <div class="frame" aria-hidden="true"></div>
         <img src="./assets/a1000.webp" width="1000" height="650" alt="Reference photo of a Canon PowerShot A1000 IS">
-        <figcaption class="hero-meta"><span>Canon PowerShot A1000 IS</span><span>Reference photo</span></figcaption>
+        <figcaption class="hero-meta"><span>Canon PowerShot A1000 IS</span></figcaption>
       </figure>
     </section>
     <div class="strip">
@@ -59,7 +61,7 @@
       </div>
       <p id="results" class="sr-only" aria-live="polite"></p>
       <div class="products" id="products"></div>
-      <noscript>Enable JavaScript to browse the catalogue and try the demo bag.</noscript>
+      <noscript>Enable JavaScript to browse the catalogue.</noscript>
     </section>
     <section id="pickup" class="pickup wrap">
       <div class="pickup-title"><p class="eyebrow">From Winnipeg, MB</p><h2>Pickup &amp;<br><em>shipping.</em></h2></div>
@@ -70,25 +72,7 @@
       </div>
     </section>
   </main>
-  <footer class="wrap footer">
-    <a class="wordmark" href="#top">dainty<span>.</span><small>DIGICAMS</small></a>
-    <p>Independent design concept · no orders or payments</p>
-    <a href="./credits.html">Image credits</a>
-  </footer>
-  <dialog id="detail" aria-labelledby="detail-title">
-    <form method="dialog" class="dialog-close"><button type="submit" aria-label="Close camera details">×</button></form>
-    <div id="detail-content"></div>
-  </dialog>
-  <dialog id="bag-dialog" class="drawer" aria-labelledby="bag-title">
-    <form method="dialog" class="dialog-close"><button type="submit" aria-label="Close bag">×</button></form>
-    <div class="drawer-body">
-      <h2 id="bag-title">Your bag.</h2>
-      <p class="muted">Demo only. Saving a camera here places no order and reserves no stock.</p>
-      <div id="bag-items"></div>
-      <div class="subtotal" id="subtotal"></div>
-      <form method="dialog"><button class="button primary" type="submit">Keep browsing</button></form>
-    </div>
-  </dialog>
-  <p class="toast" id="toast" role="status" hidden></p>
+  <footer class="site-footer"></footer>
+  <div id="cart-ui"></div>
 </body>
 </html>
